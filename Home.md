@@ -13,3 +13,7 @@ You can also read [Convertigo's programming guide](https://www.convertigo.com/do
 c8osdk-ios is divided in two parts:
 * swift-cocoapods package
 * react-native package
+
+### swift cocoapods package
+
+This is the main package that you can find on branch master. The devloppment, and add of new features is organized around this branch.
