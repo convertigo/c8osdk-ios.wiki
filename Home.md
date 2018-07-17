@@ -121,7 +121,7 @@ This will automatically triggered the [Travis CI](https://travis-ci.org/converti
 Finally when it's passed, then you can merge your change into the [master branch](https://github.com/convertigo/c8osdk-ios).
 
 Furthermore, you must transmit your changes from [master branch](https://github.com/convertigo/c8osdk-ios)
- into [RNPackaging branch](https://github.com/convertigo/c8osdk-ios/tree/RNPackaging)
+ into [RNPackaging branch](https://github.com/convertigo/c8osdk-ios/tree/RNPackaging),and re play tests both locally and remotely using the same method than for the master branch, describe above.
 
  ## Release for Cocoapods ##
 
@@ -165,3 +165,19 @@ $ pod trunk push
 NB: --allow-warnings option can be used as in [pod spec lint](#testing-the-release)
 
 ## Release for react-native ##
+
+When your changes have been done an propagated from [master branch](https://github.com/convertigo/c8osdk-ios) into [RNPackaging branch](https://github.com/convertigo/c8osdk-ios/tree/RNPackaging)
+
+ There is a few thing that you must do:
+
+ * test
+ * Update [C8oSDK.podspec](https://github.com/convertigo/c8osdk-ios/blob/master/PodSpec/C8oSDK.podspec)
+    * By incrementing spec version
+    * By incrementing spec source tag version
+    * By incrementing (eventually) spec dependency version to fetch [Podfile](https://github.com/convertigo/c8osdk-ios/blob/master/PodFile)
+    * Think about spec swift_version
+* Incrementing version number into [getSdkVersion()](https://github.com/convertigo/c8osdk-ios/blob/master/C8oSDKiOS/C8o.swift#L132-L134) method of C8o class
+* Incrementing version number into Targets => C8oSDKiOS => General => Version
+* Commit, tag and push
+
+The tag will be the release, and the other operations will be done into [react-native-c8osdk](https://github.com/convertigo/react-native-c8osdk) [wiki's](https://github.com/convertigo/react-native-c8osdk/wiki)
