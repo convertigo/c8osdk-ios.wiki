@@ -5,7 +5,9 @@ You’ll find pages about coding style, project structure, release and running t
 
 ## Get started
 
-The better way to get started is to read [Convertigo's programming guide](https://www.convertigo.com/document/all/cmp-7/7-5-1/reference-manual/convertigo-mbaas-server/convertigo-client-sdk/programming-guide/)
+The better way to understand convertigo's sdk is to read convertigo [reference manual](https://www.convertigo.com/document/all/cmp-7/7-5-1/reference-manual/convertigo-mbaas-server/convertigo-client-sdk/) about SDKs.
+
+You can also read [Convertigo's programming guide](https://www.convertigo.com/document/all/cmp-7/7-5-1/reference-manual/convertigo-mbaas-server/convertigo-client-sdk/programming-guide/)
 
 ## Working on c8osdk-ios
 
