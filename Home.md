@@ -1,4 +1,3 @@
-# Home #
 This is the place to discuss development and contribution to c8osdk for iOS.
 You’ll find pages about coding style, project structure, release and running the tests.
 
