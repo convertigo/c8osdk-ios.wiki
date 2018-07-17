@@ -1,3 +1,4 @@
+# Home #
 This is the place to discuss development and contribution to c8osdk for iOS.
 You’ll find pages about coding style, project structure, release and running the tests.
 
@@ -10,7 +11,7 @@ You’ll find pages about coding style, project structure, release and running t
 ## Contribute ##
 c8osdk-ios repository is divided in two parts:
 * swift-cocoapods package => [master branch](https://github.com/convertigo/c8osdk-ios)
-* react-native package => [RNpackaging branch](https://github.com/convertigo/c8osdk-ios/tree/RNPackaging)
+* react-native package => [RNPackaging branch](https://github.com/convertigo/c8osdk-ios/tree/RNPackaging)
 
 ### Master branch ###
 
