@@ -10,4 +10,6 @@ The better way to understand convertigo's sdk is to read convertigo [reference m
 You can also read [Convertigo's programming guide](https://www.convertigo.com/document/all/cmp-7/7-5-1/reference-manual/convertigo-mbaas-server/convertigo-client-sdk/programming-guide/)
 
 ## Working on c8osdk-ios
-
+c8osdk-ios is divided in two parts:
+* swift-cocoapods package
+* react-native package
